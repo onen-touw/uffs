@@ -1,3 +1,21 @@
+/*
+* uffs is © 2026, Anton Granitov (onen-touw), BSTU Voenmeh
+*
+* uffs is published and distributed under 
+* the Academic Software License v1.0 (ASL).
+*
+* uffs is distributed in the hope that it will be useful 
+* for non-commercial academic research, but WITHOUT ANY WARRANTY; without
+* even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+* See the ASL for more details.
+*
+* You should have received a copy of the ASL along with this program; 
+* if not, write to anton.granitov123@gmail.com or https://github.com/onen-touw.  
+* It is also published at LICENSE.md in root folder of this repository.
+*
+* You may contact the original licensor at anton.granitov123@gmail.com or https://github.com/onen-touw.
+*/
+
 // udir_t.cpp
 #include "uffs/udir.h"
 #include "uffs/ufile.h"
@@ -27,7 +45,6 @@ namespace ufo {
         if (fstp == ufs_type_t::unknown)
         {
             m_is_valid = false;
-            printf("1\n");
             return;
         }
 #endif
@@ -35,7 +52,6 @@ namespace ufo {
         if (fstp != ufs_type_t::spiffs)
         {
             m_flags.set(flag_e::support_dir);
-            printf("s\n");
         }
         else // if spiffs
         {
@@ -46,7 +62,6 @@ namespace ufo {
         // Проверяем существование директории
         if (exists_impl())
         {
-            printf("ex\n");
             m_is_valid = true;
             return;
         }
@@ -61,7 +76,6 @@ namespace ufo {
             m_is_valid = true;
             return;
         }
-        printf("2\n");
         // if after constructor we have empty interface it is cant be valid
         m_is_valid = false;
     }
@@ -118,7 +132,7 @@ namespace ufo {
         fs::path old_path = m_path / old_name;
         fs::path new_path = m_path / new_name;
         
-        if (!file_exists(old_path))
+        if (!file_exists(old_name))
         {
             return false;
         }

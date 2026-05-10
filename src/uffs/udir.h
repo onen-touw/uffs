@@ -1,3 +1,21 @@
+/*
+* uffs is © 2026, Anton Granitov (onen-touw), BSTU Voenmeh
+*
+* uffs is published and distributed under 
+* the Academic Software License v1.0 (ASL).
+*
+* uffs is distributed in the hope that it will be useful 
+* for non-commercial academic research, but WITHOUT ANY WARRANTY; without
+* even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+* See the ASL for more details.
+*
+* You should have received a copy of the ASL along with this program; 
+* if not, write to anton.granitov123@gmail.com or https://github.com/onen-touw.  
+* It is also published at LICENSE.md in root folder of this repository.
+*
+* You may contact the original licensor at anton.granitov123@gmail.com or https://github.com/onen-touw.
+*/
+
  /// @file udir.h
  /// @author Your Name <your.email@example.com>
  /// @version 1.0.0
@@ -14,7 +32,6 @@
  ///       - list_subdirs() always returns empty
  /// 
  /// @copyright Copyright (c) 2026
- /// @license MIT
 
 #pragma once
 
