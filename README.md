@@ -1,4 +1,4 @@
-# u_cns (File system library for ESP32)
+# u_sys (UFO system utilities for ESP32)
 
 [![License](https://img.shields.io/badge/license-ASL-red.svg)](LICENSE)
 [![C++ Version](https://img.shields.io/badge/C%2B%2B-17-orange.svg)](https://isocpp.org/)
